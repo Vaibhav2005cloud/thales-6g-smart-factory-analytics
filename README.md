@@ -1,3 +1,6 @@
+> 💼 **Available for freelance dashboard & analytics work** — [Hire me on Fiverr](https://www.fiverr.com/datavizvaibh)
+
+---
 # 🛰️ Thales 6G Smart Factory Analytics
 
 **Manufacturing Process Health and Operational Efficiency Analysis in 6G-Enabled Smart Factories**
